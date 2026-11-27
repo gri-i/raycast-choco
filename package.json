@@ -4,7 +4,7 @@
   "title": "Chocolatey",
   "description": "Search, install, upgrade, pin, and uninstall Chocolatey packages on Windows, manage sources, and export package manifests.",
   "icon": "icon.png",
-  "author": "raycast-choco",
+  "author": "user_fb2826b29bbab02dfe18",
   "categories": [
     "Developer Tools",
     "System"
@@ -124,6 +124,7 @@
     "dev": "ray develop",
     "lint": "ray lint",
     "fix-lint": "ray lint --fix",
+    "publish": "ray publish",
     "test": "node -e \"require('esbuild').buildSync({entryPoints:['test/parser.test.ts'],bundle:true,platform:'node',format:'cjs',outfile:'.test-dist/parser.test.cjs'})\" && node --test .test-dist/parser.test.cjs"
   },
   "dependencies": {
