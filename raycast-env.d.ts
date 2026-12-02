@@ -12,7 +12,7 @@ type ExtensionPreferences = {
   "chocoPath"?: string,
   /** Elevation Method - How administrative Chocolatey commands (install, upgrade, uninstall, pin, sources) are executed. */
   "elevationMethod": "uac" | "gsudo" | "terminal" | "none",
-  /** undefined - Pass -y to install, upgrade, and uninstall commands so they run without interactive prompts. */
+  /** undefined - Pass -y to install, upgrade, and uninstall commands. When disabled, commands open in an interactive terminal window so you can answer prompts. */
   "confirmAutomatically": boolean,
   /** undefined - Fetch rich package metadata, icons, and download counts quickly from community.chocolatey.org. Disable to query local/private sources via choco search. */
   "useCommunityApi": boolean,
